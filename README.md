@@ -13,7 +13,7 @@ This application helps users manage their daily tasks efficiently with authentic
 
 | New Task Dashboard                                    | Completed Task  Dashboard                                 | Canceled Task  Dashboard                              |
 |-------------------------------------------------------|-----------------------------------------------------------|-------------------------------------------------------|
-| ![NewTaskDashboard](screenshots/newtaskdashboard.png) | ![Completed Task](screenshots/completedtaskdashboard.png) | ![Canceled Task](screenshots/canceltaskdashboard.png) |
+| ![NewTaskDashboard](screenshots/newtaskdashboard.png) | ![Completed Task](screenshots/completetaskdashboard.png) | ![Canceled Task](screenshots/canceltaskdashboard.png) |
 
 | Progress Task Dashboard                             | Add Task                             | Update Profile                            |
 |-----------------------------------------------------| ------------------------------------ |-------------------------------------------|
